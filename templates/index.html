@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Predict Dating Matches</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="title">Predict Online Dating Matches</div>
+        <form action="/" method="POST">
+            <div class="form">
+                <div class="inputfield">
+                    <label for="Gender">Gender</label>
+                    <div class = "custom_select">
+                        <select name="Gender" id="Gender">
+                            <option value="" selected hidden>Select</option>
+                            <option value="0">Male</option>
+                            <option value="1">Female</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="inputfield">
+                    <label for="PurchasedVIP">PurchasedVIP</label>
+                    <div class = "custom_select">
+                        <select name="PurchasedVIP" id="PurchasedVIP">
+                            <option value="" selected hidden>Select</option>
+                            <option value="0">No</option>
+                            <option value="1">Yes</option>
+                        </select> 
+                    </div>
+                </div>
+                <div class="inputfield">
+                    <label for="Income">Income</label>
+                    <input class="input" type="text" name="Income" required>
+                </div>
+                <div class="inputfield">
+                    <label for="Children">Children</label>
+                    <input class="input" type="text" name="Children" required>
+                </div>
+                <div class="inputfield">
+                    <label for="Age">Age</label>
+                    <input class="input" type="text" name="Age" required>
+                </div>
+                <div class="inputfield">
+                    <label for="Attractiveness">Attractiveness</label>           
+                    <div class = "custom_select">
+                        <select name="Attractiveness" id="Attractiveness">
+                            <option value="" selected hidden>Select</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                            <option value="6">6</option>
+                            <option value="7">7</option>
+                            <option value="8">8</option>
+                            <option value="9">9</option>
+                            <option value="10">10</option>
+                        </select> 
+                    </div>
+                </div>
+                <div class="inputfield">
+                    <input class="btn" type="submit" value="Precict Price">
+                </div>
+            </div>
+        </form>
+
+        <div class="result">
+            {% if pred_value != 0 %}
+            <p>Matches : {{pred_value}}</p>
+            {% endif %}
+        </div>
+    <footer>
+        <b><p>&copy; GROUP 125. All rights reserved by <br> SLIIT 2nd year 1st semester group 125.</p></b>
+    </footer>
+    </div>
+</body>
+</html>
